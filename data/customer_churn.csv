@@ -1,0 +1,11 @@
+gender,SeniorCitizen,Partner,Dependents,tenure,MonthlyCharges,TotalCharges,Churn
+Male,0,Yes,No,1,29.85,29.85,No
+Female,0,No,No,5,56.95,284.75,No
+Male,1,No,No,2,53.85,107.70,Yes
+Female,0,Yes,Yes,12,42.30,507.60,No
+Male,1,No,Yes,24,70.15,1683.60,Yes
+Female,0,Yes,No,36,89.50,3222.00,No
+Male,0,No,No,8,65.20,521.60,Yes
+Female,1,Yes,Yes,48,99.95,4797.60,No
+Male,0,Yes,No,18,54.40,979.20,No
+Female,1,No,No,3,75.10,225.30,Yes
